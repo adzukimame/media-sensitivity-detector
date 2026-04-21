@@ -1,6 +1,6 @@
 # Media Sensitivity Detector
 
-Media sensitivity detection API using Hono + nsfwjs. Detects NSFW content in images and videos. Use for misskey.
+Media sensitivity detection API using Hono + nsfwjs. Detects NSFW content in images and videos. Developed for Misskey.
 
 ## Build
 
